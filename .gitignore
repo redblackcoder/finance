@@ -1,0 +1,19 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# --- UV & Environments ---
+# We keep pyproject.toml and uv.lock, but ignore the actual env
+.venv/
+
+# --- OS / IDE ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Optional: Local Python Version ---
+# If you want teammates to be forced to use your Python version, 
+# don't ignore this. If you want them to use their own, uncomment:
+# .python-version
